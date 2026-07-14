@@ -1,0 +1,6 @@
+{
+  "name": "Sobirbek Online Shop",
+  "description": "An interactive electronics online store with secure user registration/login, role-based access control (Mijoz/Sotuvchi) for product management, sales notifications, price tracking, multi-language support, and light/dark themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
